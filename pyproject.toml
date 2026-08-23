@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc_parser"
+version = "0.1.0"
+description = "Small, dependency-free text parser for resumes and other plain-text documents: sections, emails, phone numbers, name candidates, skills."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Joel Stephen", email = "jojostev@gmail.com" }]
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://github.com/joelstephen97/doc_parser"
+
+[project.scripts]
+doc-parser = "doc_parser.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["doc_parser*"]

@@ -96,8 +96,6 @@ class DocumentParser:
         """
         Extract phone numbers from the cleaned text.
         """
-        import re
-
         phones = []
 
         # Pattern for formatted international numbers (preserves original format)

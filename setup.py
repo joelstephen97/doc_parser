@@ -1,15 +1,4 @@
-from setuptools import setup, find_packages
+# Kept for tooling that still expects a setup.py; all metadata lives in pyproject.toml.
+from setuptools import setup
 
-setup(
-    name="doc_parser",
-    version="0.1.0",
-    description="A powerful document parser for resumes and general documents.",
-    author="Joel Stephen",
-    author_email="jojostev@gmail.com",
-    packages=find_packages(),
-    python_requires=">=3.6",
-    classifiers=[
-        "Programming Language :: Python :: 3",
-        "Operating System :: OS Independent",
-    ],
-)
+setup()
