@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Small, dependency-free text parser for resumes and other plain-text documents: sections, emails, phone numbers, name candidates, skills."
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Joel Stephen", email = "jojostev@gmail.com" }]
+authors = [{ name = "Joel Stephen", email = "joel.stephen.work@gmail.com" }]
 requires-python = ">=3.7"
 classifiers = [
     "Programming Language :: Python :: 3",
